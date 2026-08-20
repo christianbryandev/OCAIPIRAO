@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Empório O Caipirão — sabores, tradição e aquele jeitinho especial do interior.">
+  <meta name="theme-color" content="#233a24">
+  <title>Empório O Caipirão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Empório O Caipirão - início">
+      <span class="brand-mark" aria-hidden="true">🌽</span>
+      <span><strong>Empório</strong> O Caipirão</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#emporio">O Empório</a>
+      <a href="#sabores">Sabores</a>
+      <a href="#diferenciais">Diferenciais</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Sabor que abraça</p>
+        <h1>Coisa boa da roça, bem pertinho de você.</h1>
+        <p class="hero-text">Uma seleção especial de sabores que trazem aconchego, tradição e aquele gostinho inesquecível do interior.</p>
+        <a class="button" href="#sabores">Conheça o empório</a>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de uma cesta com produtos do campo">
+        <div class="sun"></div>
+        <div class="hill hill-one"></div>
+        <div class="hill hill-two"></div>
+        <div class="basket">
+          <span>🍞</span><span>🧀</span><span>🍯</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="emporio" class="about section">
+      <div>
+        <p class="eyebrow">Nosso cantinho</p>
+        <h2>Simples, gostoso e cheio de tradição</h2>
+      </div>
+      <p>No Empório O Caipirão, cada escolha tem um propósito: levar à sua mesa produtos que lembram casa de vó, café passado na hora e conversa boa na varanda.</p>
+    </section>
+
+    <section id="sabores" class="products section">
+      <div class="section-heading">
+        <p class="eyebrow">Sabores do interior</p>
+        <h2>Tem sempre coisa boa por aqui</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🧀</span>
+          <h3>Queijos & quitutes</h3>
+          <p>Sabores que combinam com café fresquinho e bons encontros.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🍯</span>
+          <h3>Doces & compotas</h3>
+          <p>Receitas que despertam memórias e adoçam qualquer momento.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">☕</span>
+          <h3>Cafés & bebidas</h3>
+          <p>Aquele aroma irresistível que faz todo mundo chegar mais perto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="features section">
+      <div class="section-heading">
+        <p class="eyebrow">Feito com carinho</p>
+        <h2>O melhor da simplicidade</h2>
+      </div>
+      <div class="feature-list">
+        <div><strong>Seleção especial</strong><span>Produtos escolhidos com cuidado.</span></div>
+        <div><strong>Sabor de verdade</strong><span>Tradição que dá gosto compartilhar.</span></div>
+        <div><strong>Jeito acolhedor</strong><span>Um empório feito para você se sentir em casa.</span></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">Empório O Caipirão</p>
+      <h2>Da roça para a sua mesa.</h2>
+      <p>Sabor, afeto e tradição em cada detalhe.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span aria-hidden="true">🌽</span><strong>Empório O Caipirão</strong></div>
+    <div class="legal">
+      <p><strong>Razão Social:</strong> PONTO NETWORK EMPORIO E SABOR LTDA</p>
+      <p><strong>CNPJ:</strong> 61.965.640/0001-20</p>
+    </div>
+    <p class="copyright">© <span id="year"></span> Empório O Caipirão. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
